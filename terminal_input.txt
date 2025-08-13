@@ -1,0 +1,6 @@
+yolo detect train data=datasets/my_dataset.yaml model=yolov8n.yaml pretrained=HYZ/yolov8n.pt epochs=200 batch=16  lr0=0.01 resume=True
+
+yolo detect val data=datasets/my_dataset.yaml model=runs/detect/train6/weights/best.pt     batch=16
+
+
+

@@ -1,0 +1,8 @@
+path: /home/heyizheng/HYZ/datasets/my_dataset
+train: images/trainset
+val: images/valset
+test: #ghhh
+
+nc: 4
+names: [bike, bus, car, truck]
+
